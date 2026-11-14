@@ -54,21 +54,6 @@
     "order": 1
   },
   {
-    "id": "371be508-b291-8002-9b38-c1b0744b2f15",
-    "slug": "local-rag-pipeline",
-    "name": "Local RAG Pipeline",
-    "summary": "Chat with your own PDFs and notes, fully local, private, zero API keys. Drop in documents, get grounded answers. Built on llama.cpp, FAISS, and sentence-transformers.",
-    "productType": "AI Productivity Suite",
-    "links": [
-      {
-        "url": "https://github.com/lilithfactor/rag-pipeline.git",
-        "label": "GitHub"
-      }
-    ],
-    "kpis": [],
-    "order": 2
-  },
-  {
     "id": "325be508-b291-808a-a97f-c02a2306be00",
     "slug": "applifai",
     "name": "Applifai",
@@ -88,7 +73,7 @@
       "Efficiency",
       "Usability"
     ],
-    "order": 3
+    "order": 2
   },
   {
     "id": "325be508-b291-808c-b1d7-c283107fa810",
@@ -110,7 +95,7 @@
       "Efficiency",
       "Usability"
     ],
-    "order": 4
+    "order": 3
   },
   {
     "id": "2f5be508-b291-800d-8509-c105dacbd144",
@@ -128,6 +113,6 @@
       "Usability",
       "Efficiency"
     ],
-    "order": 5
+    "order": 4
   }
 ]
