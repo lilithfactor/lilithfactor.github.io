@@ -1,5 +1,18 @@
 [
   {
+    "id": "431be508-b291-80ad-ae3b-f0386402296a",
+    "slug": "steal-like-an-artist",
+    "name": "Steal like an artist",
+    "author": "Austin Kleon",
+    "domain": [
+      "Frameworks and Logic"
+    ],
+    "status": "reading",
+    "month": "Dec",
+    "year": 2026,
+    "order": 0
+  },
+  {
     "id": "421be508-b291-8039-b764-ee2870afd291",
     "slug": "tuesdays-with-morrie",
     "name": "Tuesdays with Morrie",
@@ -11,23 +24,12 @@
     "status": "done",
     "month": "Nov",
     "year": 2026,
-    "order": 0
+    "order": 1
   },
   {
     "id": "35bbe508-b291-8059-9219-f396d869a384",
     "slug": "thinking-fast-and-slow",
     "name": "Thinking fast and slow",
-    "author": null,
-    "domain": [],
-    "status": "enqueued",
-    "month": null,
-    "year": null,
-    "order": 1
-  },
-  {
-    "id": "35bbe508-b291-805f-bb87-c80546dff628",
-    "slug": "steal-like-an-artist",
-    "name": "Steal like an artist",
     "author": null,
     "domain": [],
     "status": "enqueued",
