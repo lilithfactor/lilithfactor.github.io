@@ -1,5 +1,346 @@
 [
   {
+    "id": "43bbe508-b291-8102-bb2a-da3f2957429c",
+    "slug": "when-breath-becomes-air",
+    "name": "When Breath Becomes Air",
+    "author": "Paul Kalanithi",
+    "domain": [
+      "Philosophy",
+      "Biography"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 0
+  },
+  {
+    "id": "43bbe508-b291-8109-96d4-e79947431b7e",
+    "slug": "meditations",
+    "name": "Meditations",
+    "author": "Marcus Aurelius",
+    "domain": [
+      "Philosophy",
+      "Leadership & Philosophy"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 1
+  },
+  {
+    "id": "43bbe508-b291-8109-9a9e-d4d463e1075b",
+    "slug": "letters-to-a-young-poet",
+    "name": "Letters to a Young Poet",
+    "author": "Rainer Maria Rilke",
+    "domain": [
+      "Philosophy",
+      "Personal Development"
+    ],
+    "status": "up next",
+    "month": "Dec",
+    "year": 2026,
+    "order": 2
+  },
+  {
+    "id": "43bbe508-b291-8129-80c4-c5978967e054",
+    "slug": "the-art-of-gathering",
+    "name": "The Art of Gathering",
+    "author": "Priya Parker",
+    "domain": [
+      "Psychology & Communication"
+    ],
+    "status": "tbd",
+    "month": null,
+    "year": null,
+    "order": 3
+  },
+  {
+    "id": "43bbe508-b291-812d-938b-ef8f50029bae",
+    "slug": "the-psychology-of-money",
+    "name": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "domain": [
+      "Finance",
+      "Psychology & Communication"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 4
+  },
+  {
+    "id": "43bbe508-b291-8144-a87f-e7d528e5a8d2",
+    "slug": "chess-story",
+    "name": "Chess Story",
+    "author": "Stefan Zweig",
+    "domain": [
+      "Psychology & Communication",
+      "Philosophy"
+    ],
+    "status": "up next",
+    "month": "Dec",
+    "year": 2026,
+    "order": 5
+  },
+  {
+    "id": "43bbe508-b291-814d-9a6a-d9660aabc5db",
+    "slug": "the-boom-effect",
+    "name": "The Boom Effect",
+    "author": "Aayush Puthran & Nicholas Brookes",
+    "domain": [
+      "Biography"
+    ],
+    "status": "tbd",
+    "month": null,
+    "year": null,
+    "order": 6
+  },
+  {
+    "id": "43bbe508-b291-814e-b4d2-c9b3337c099a",
+    "slug": "elon-musk",
+    "name": "Elon Musk",
+    "author": "Walter Isaacson",
+    "domain": [
+      "Biography",
+      "Product & Business"
+    ],
+    "status": "tbd",
+    "month": null,
+    "year": null,
+    "order": 7
+  },
+  {
+    "id": "43bbe508-b291-8161-875b-e369db12ce0f",
+    "slug": "deep-work",
+    "name": "Deep Work",
+    "author": "Cal Newport",
+    "domain": [
+      "Personal Development",
+      "Frameworks and Logic"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 8
+  },
+  {
+    "id": "43bbe508-b291-8167-be3a-c728b9c0bd84",
+    "slug": "youre-not-listening",
+    "name": "You're Not Listening",
+    "author": "Kate Murphy",
+    "domain": [
+      "Psychology & Communication"
+    ],
+    "status": "tbd",
+    "month": null,
+    "year": null,
+    "order": 9
+  },
+  {
+    "id": "43bbe508-b291-8184-92f3-dd3e70f23cdd",
+    "slug": "will-ai-murder-us-all",
+    "name": "Will AI Murder Us All?",
+    "author": "Aakash Singh Rathore",
+    "domain": [
+      "Society",
+      "Philosophy"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 10
+  },
+  {
+    "id": "43bbe508-b291-818e-be18-f7309e81c4d0",
+    "slug": "the-art-of-organizing-thoughts",
+    "name": "The Art of Organizing Thoughts",
+    "author": "Shigehiko Toyama",
+    "domain": [
+      "Frameworks and Logic",
+      "Philosophy"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 11
+  },
+  {
+    "id": "43bbe508-b291-819f-b73a-f93b5d6e088b",
+    "slug": "the-constitution-and-the-people",
+    "name": "The Constitution and the People",
+    "author": "Anurag Bhaskar",
+    "domain": [
+      "History & Society"
+    ],
+    "status": "tbd",
+    "month": null,
+    "year": null,
+    "order": 12
+  },
+  {
+    "id": "43bbe508-b291-81a0-b295-feac12a297e9",
+    "slug": "salt-a-world-history",
+    "name": "Salt: A World History",
+    "author": "Mark Kurlansky",
+    "domain": [
+      "History",
+      "Society"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 13
+  },
+  {
+    "id": "43bbe508-b291-81a4-b932-c5c2f8f35b35",
+    "slug": "the-expectation-effect",
+    "name": "The Expectation Effect",
+    "author": "David Robson",
+    "domain": [
+      "Psychology & Communication",
+      "Personal Development"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 14
+  },
+  {
+    "id": "43bbe508-b291-81ae-900e-fc771c2948cb",
+    "slug": "how-to-win-friends-and-influence-people",
+    "name": "How to Win Friends and Influence People",
+    "author": "Dale Carnegie",
+    "domain": [
+      "Psychology & Communication"
+    ],
+    "status": "tbd",
+    "month": null,
+    "year": null,
+    "order": 15
+  },
+  {
+    "id": "43bbe508-b291-81af-9829-f2e19fdfe079",
+    "slug": "the-order-of-time",
+    "name": "The Order of Time",
+    "author": "Carlo Rovelli",
+    "domain": [
+      "Philosophy",
+      "Frameworks and Logic"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 16
+  },
+  {
+    "id": "43bbe508-b291-81b5-a836-f58b2d6fa95a",
+    "slug": "our-moon-has-blood-clots",
+    "name": "Our Moon Has Blood Clots",
+    "author": "Rahul Pandita",
+    "domain": [
+      "History",
+      "Biography"
+    ],
+    "status": "tbd",
+    "month": null,
+    "year": null,
+    "order": 17
+  },
+  {
+    "id": "43bbe508-b291-81bc-b0ac-df6d624b378d",
+    "slug": "supercommunicators",
+    "name": "Supercommunicators",
+    "author": "Charles Duhigg",
+    "domain": [
+      "Psychology & Communication"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 18
+  },
+  {
+    "id": "43bbe508-b291-81ce-b499-ca4720fb481e",
+    "slug": "the-7-habits-of-highly-effective-people",
+    "name": "The 7 Habits of Highly Effective People",
+    "author": "Stephen R. Covey",
+    "domain": [
+      "Personal Development"
+    ],
+    "status": "tbd",
+    "month": null,
+    "year": null,
+    "order": 19
+  },
+  {
+    "id": "43bbe508-b291-81d9-9419-c08f4e7d669f",
+    "slug": "what-i-talk-about-when-i-talk-about-running",
+    "name": "What I Talk About When I Talk About Running",
+    "author": "Haruki Murakami",
+    "domain": [
+      "Biography",
+      "Personal Development"
+    ],
+    "status": "tbd",
+    "month": null,
+    "year": null,
+    "order": 20
+  },
+  {
+    "id": "43bbe508-b291-81e3-9df3-edef19b30fbb",
+    "slug": "the-good-life",
+    "name": "The Good Life",
+    "author": "Robert Waldinger & Marc Schulz",
+    "domain": [
+      "Psychology & Communication",
+      "Personal Development"
+    ],
+    "status": "tbd",
+    "month": null,
+    "year": null,
+    "order": 21
+  },
+  {
+    "id": "43bbe508-b291-81f9-9e7e-f3c376a0448e",
+    "slug": "how-to-know-a-person",
+    "name": "How to Know a Person",
+    "author": "David Brooks",
+    "domain": [
+      "Psychology & Communication"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 22
+  },
+  {
+    "id": "43bbe508-b291-81fd-b003-e9bc89bc793f",
+    "slug": "the-nitrogen-bomb",
+    "name": "The Nitrogen Bomb",
+    "author": "Jacob Koshy",
+    "domain": [
+      "Society",
+      "History"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 23
+  },
+  {
+    "id": "43abe508-b291-80e8-b6b2-d923f1a2d5cc",
+    "slug": "psycho-cybernetics",
+    "name": "Psycho Cybernetics",
+    "author": "Maxwell Maltz",
+    "domain": [
+      "Psychology & Communication"
+    ],
+    "status": "enqueued",
+    "month": null,
+    "year": 2027,
+    "order": 24
+  },
+  {
     "id": "431be508-b291-80ad-ae3b-f0386402296a",
     "slug": "steal-like-an-artist",
     "name": "Steal like an artist",
@@ -10,7 +351,7 @@
     "status": "done",
     "month": "Dec",
     "year": 2026,
-    "order": 0
+    "order": 25
   },
   {
     "id": "421be508-b291-8039-b764-ee2870afd291",
@@ -24,40 +365,49 @@
     "status": "done",
     "month": "Nov",
     "year": 2026,
-    "order": 1
+    "order": 26
   },
   {
     "id": "35bbe508-b291-8059-9219-f396d869a384",
     "slug": "thinking-fast-and-slow",
     "name": "Thinking fast and slow",
-    "author": null,
-    "domain": [],
+    "author": "Daniel Kahneman",
+    "domain": [
+      "Psychology & Communication",
+      "Frameworks and Logic"
+    ],
     "status": "enqueued",
     "month": null,
-    "year": null,
-    "order": 2
+    "year": 2027,
+    "order": 27
   },
   {
     "id": "35bbe508-b291-80cd-8190-d4ad86cc094c",
     "slug": "hooked",
     "name": "Hooked",
-    "author": null,
-    "domain": [],
+    "author": "Nir Eyal",
+    "domain": [
+      "Product & Business",
+      "Psychology & Communication"
+    ],
     "status": "enqueued",
     "month": null,
-    "year": null,
-    "order": 3
+    "year": 2027,
+    "order": 28
   },
   {
     "id": "35bbe508-b291-80a7-9922-f7ab63a30eb0",
     "slug": "unreasonable-hospitality",
     "name": "Unreasonable Hospitality",
-    "author": null,
-    "domain": [],
-    "status": "tbd",
+    "author": "Will Guidara",
+    "domain": [
+      "Product & Business",
+      "Leadership & Philosophy"
+    ],
+    "status": "enqueued",
     "month": null,
-    "year": null,
-    "order": 4
+    "year": 2027,
+    "order": 29
   },
   {
     "id": "326be508-b291-806f-bb55-d9c2ed5cf9bf",
@@ -67,8 +417,8 @@
     "domain": [],
     "status": "tbd",
     "month": null,
-    "year": 2027,
-    "order": 5
+    "year": null,
+    "order": 30
   },
   {
     "id": "30abe508-b291-808c-b131-fd69c620bed0",
@@ -80,40 +430,40 @@
       "Frameworks and Logic",
       "Biography"
     ],
-    "status": "enqueued",
+    "status": "tbd",
     "month": null,
-    "year": 2026,
-    "order": 6
+    "year": null,
+    "order": 31
   },
   {
     "id": "2f6be508-b291-8036-9352-d7fe051a56c1",
     "slug": "the-art-of-strategy",
     "name": "The Art of Strategy",
-    "author": "Avinash Dixit",
+    "author": "Avinash Dixit & Barry Nalebuff",
     "domain": [
       "Psychology & Communication",
       "Product & Business",
       "Frameworks and Logic"
     ],
-    "status": "up next",
+    "status": "enqueued",
     "month": null,
-    "year": 2026,
-    "order": 7
+    "year": 2027,
+    "order": 32
   },
   {
     "id": "2eebe508-b291-80b2-877a-d7fcabe2ac72",
-    "slug": "elon-musk-steve-jobs",
-    "name": "Elon Musk, Steve Jobs",
+    "slug": "steve-jobs",
+    "name": "Steve Jobs",
     "author": "Walter Isaacson",
     "domain": [
       "Leadership & Philosophy",
       "Product & Business",
       "Biography"
     ],
-    "status": "tbd",
+    "status": "enqueued",
     "month": null,
-    "year": null,
-    "order": 8
+    "year": 2027,
+    "order": 33
   },
   {
     "id": "2eebe508-b291-803e-b047-fd24b139c89a",
@@ -128,7 +478,7 @@
     "status": "tbd",
     "month": null,
     "year": null,
-    "order": 9
+    "order": 34
   },
   {
     "id": "2eebe508-b291-8049-b008-c150aa0b7cf9",
@@ -142,7 +492,7 @@
     "status": "tbd",
     "month": null,
     "year": null,
-    "order": 10
+    "order": 35
   },
   {
     "id": "2eebe508-b291-801f-a565-e92e3f837edb",
@@ -156,9 +506,9 @@
       "Frameworks and Logic"
     ],
     "status": "enqueued",
-    "month": "Jul",
-    "year": 2026,
-    "order": 11
+    "month": null,
+    "year": 2027,
+    "order": 36
   },
   {
     "id": "2eebe508-b291-80ea-b54f-e0d05a5b7cd3",
@@ -172,7 +522,7 @@
     "status": "tbd",
     "month": null,
     "year": null,
-    "order": 12
+    "order": 37
   },
   {
     "id": "2eebe508-b291-8086-be46-c21bb68843c4",
@@ -186,7 +536,7 @@
     "status": "done",
     "month": "Feb",
     "year": 2026,
-    "order": 13
+    "order": 38
   },
   {
     "id": "2eabe508-b291-8090-aca7-ce4b783bbff5",
@@ -200,8 +550,8 @@
     ],
     "status": "enqueued",
     "month": null,
-    "year": 2026,
-    "order": 14
+    "year": 2027,
+    "order": 39
   },
   {
     "id": "2eabe508-b291-80a8-932f-dc5884f25e96",
@@ -215,9 +565,9 @@
       "Society"
     ],
     "status": "reading",
-    "month": "Feb",
+    "month": "Dec",
     "year": 2026,
-    "order": 15
+    "order": 40
   },
   {
     "id": "2eabe508-b291-8042-bece-ef4aa1f3f2a1",
@@ -231,7 +581,7 @@
     "status": "tbd",
     "month": null,
     "year": null,
-    "order": 16
+    "order": 41
   },
   {
     "id": "2eabe508-b291-8042-9bd7-d6fd43034615",
@@ -242,10 +592,10 @@
       "Leadership & Philosophy",
       "Personal Development"
     ],
-    "status": "tbd",
-    "month": null,
-    "year": null,
-    "order": 17
+    "status": "enqueued",
+    "month": "Jan",
+    "year": 2027,
+    "order": 42
   },
   {
     "id": "2e4be508-b291-812c-bb4b-d81edc670cff",
@@ -258,7 +608,7 @@
     "status": "done",
     "month": "Nov",
     "year": 2025,
-    "order": 18
+    "order": 43
   },
   {
     "id": "2e4be508-b291-813e-9efc-d64fe0afc9b0",
@@ -271,7 +621,7 @@
     "status": "done",
     "month": "Dec",
     "year": 2025,
-    "order": 19
+    "order": 44
   },
   {
     "id": "2e4be508-b291-81a3-bf4f-e2aa0cdde303",
@@ -284,7 +634,7 @@
     "status": "done",
     "month": null,
     "year": 2025,
-    "order": 20
+    "order": 45
   },
   {
     "id": "2e4be508-b291-81a4-8dfa-feed921126b5",
@@ -299,7 +649,7 @@
     "status": "tbd",
     "month": null,
     "year": null,
-    "order": 21
+    "order": 46
   },
   {
     "id": "2e4be508-b291-81e7-ad06-c9d872cd6726",
@@ -313,7 +663,7 @@
     "status": "tbd",
     "month": null,
     "year": null,
-    "order": 22
+    "order": 47
   },
   {
     "id": "2e4be508-b291-8100-bc96-eca62f32e8b3",
@@ -326,7 +676,7 @@
     "status": "done",
     "month": null,
     "year": 2025,
-    "order": 23
+    "order": 48
   },
   {
     "id": "2e4be508-b291-813a-b18b-fe8709185c22",
@@ -340,7 +690,7 @@
     "status": "done",
     "month": "Feb",
     "year": 2026,
-    "order": 24
+    "order": 49
   },
   {
     "id": "2e4be508-b291-814c-90e3-fd185d409403",
@@ -353,7 +703,7 @@
     "status": "done",
     "month": "Jan",
     "year": 2026,
-    "order": 25
+    "order": 50
   },
   {
     "id": "2e4be508-b291-8152-9ba8-eac6cb5c4ed2",
@@ -366,7 +716,7 @@
     "status": "done",
     "month": null,
     "year": 2025,
-    "order": 26
+    "order": 51
   },
   {
     "id": "2e4be508-b291-81a4-a39e-f95be398bcf1",
@@ -380,7 +730,7 @@
     "status": "done",
     "month": "Sept",
     "year": 2025,
-    "order": 27
+    "order": 52
   },
   {
     "id": "2e4be508-b291-81ab-9403-cdf2d03fbc65",
@@ -393,7 +743,7 @@
     "status": "done",
     "month": "Oct",
     "year": 2025,
-    "order": 28
+    "order": 53
   },
   {
     "id": "2e4be508-b291-81b1-8b15-fea6f6293d4c",
@@ -406,7 +756,7 @@
     "status": "done",
     "month": "Nov",
     "year": 2025,
-    "order": 29
+    "order": 54
   },
   {
     "id": "2e4be508-b291-81d0-bd4f-e02829ac4833",
@@ -419,7 +769,7 @@
     "status": "done",
     "month": "Jan",
     "year": 2026,
-    "order": 30
+    "order": 55
   },
   {
     "id": "2e4be508-b291-8122-a6d8-de7a1e046fd6",
@@ -432,7 +782,7 @@
     "status": "done",
     "month": null,
     "year": 2025,
-    "order": 31
+    "order": 56
   },
   {
     "id": "2e4be508-b291-8157-982e-febbff4981d2",
@@ -447,7 +797,7 @@
     "status": "tbd",
     "month": null,
     "year": null,
-    "order": 32
+    "order": 57
   },
   {
     "id": "2e4be508-b291-815d-9c29-d999877024a9",
@@ -461,7 +811,7 @@
     "status": "done",
     "month": "Jan",
     "year": 2026,
-    "order": 33
+    "order": 58
   },
   {
     "id": "2e4be508-b291-81ab-8bac-ff687c560f51",
@@ -475,7 +825,7 @@
     "status": "done",
     "month": "Jan",
     "year": 2026,
-    "order": 34
+    "order": 59
   },
   {
     "id": "2e4be508-b291-81c5-8089-ebc7e1bafa8f",
@@ -490,7 +840,7 @@
     "status": "done",
     "month": "Feb",
     "year": 2026,
-    "order": 35
+    "order": 60
   },
   {
     "id": "2e4be508-b291-8119-af83-f3fe8d44ef1f",
@@ -503,6 +853,6 @@
     "status": "done",
     "month": null,
     "year": 2025,
-    "order": 36
+    "order": 61
   }
 ]

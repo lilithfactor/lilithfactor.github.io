@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-10T07:17:40.218Z",
+  "syncedAt": "2026-12-19T13:28:10.941Z",
   "counts": {
     "caseStudies": 8,
     "productDives": 7,
     "projects": 6,
     "recommendations": 2,
-    "library": 37,
+    "library": 62,
     "beyond": 5
   },
   "warnings": [
@@ -15,9 +15,6 @@
     "caseStudies \"Configurator: Visualize, Customize, Compare, Purchase\": body is only 6 words",
     "caseStudies \"Brand-led agent: Expert Guidance, Instant\": body is only 2 words",
     "caseStudies \"Visual Compare for Mass‑Market Buyers\": body contains an unrendered \"video\" block",
-    "library: \"Thinking fast and slow\" has no Author",
-    "library: \"Hooked\" has no Author",
-    "library: \"Unreasonable Hospitality\" has no Author",
     "library: \"Bhagavad Gita\" has no Author"
   ]
 }
