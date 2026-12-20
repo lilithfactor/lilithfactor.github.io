@@ -1,413 +1,1158 @@
 [
   {
+    "id": "43cbe508-b291-8117-b477-ed3cf3a750bd",
+    "slug": "the-five-rules-for-successful-stock-investing",
+    "name": "The Five Rules for Successful Stock Investing",
+    "author": "Pat Dorsey",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 0
+  },
+  {
+    "id": "43cbe508-b291-8131-be5a-fb6b6590a59c",
+    "slug": "mastering-the-market-cycle",
+    "name": "Mastering the Market Cycle",
+    "author": "Howard Marks",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 1
+  },
+  {
+    "id": "43cbe508-b291-8140-a71f-c66f156284ac",
+    "slug": "principles-for-dealing-with-the-changing-world-order",
+    "name": "Principles for Dealing with the Changing World Order",
+    "author": "Ray Dalio",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 2
+  },
+  {
+    "id": "43cbe508-b291-8150-a694-cb8f343c221d",
+    "slug": "anatomy-of-the-bear",
+    "name": "Anatomy of the Bear",
+    "author": "Russell Napier",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 3
+  },
+  {
+    "id": "43cbe508-b291-8188-94d7-c9fdb0bc6805",
+    "slug": "company-of-one",
+    "name": "Company of One",
+    "author": "Paul Jarvis",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 4
+  },
+  {
+    "id": "43cbe508-b291-81a2-8193-fae3d38988df",
+    "slug": "i-will-teach-you-to-be-rich",
+    "name": "I Will Teach You to Be Rich",
+    "author": "Ramit Sethi",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 5
+  },
+  {
+    "id": "43cbe508-b291-81a3-a1d6-d533e92d416e",
+    "slug": "the-simple-path-to-wealth",
+    "name": "The Simple Path to Wealth",
+    "author": "JL Collins",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 6
+  },
+  {
+    "id": "43cbe508-b291-81aa-9422-d2dd3c2319a8",
+    "slug": "money-master-the-game",
+    "name": "Money: Master the Game",
+    "author": "Tony Robbins",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 7
+  },
+  {
+    "id": "43cbe508-b291-81b1-9e30-e528ca76719a",
+    "slug": "the-investment-checklist",
+    "name": "The Investment Checklist",
+    "author": "Michael Shearn",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 8
+  },
+  {
+    "id": "43cbe508-b291-81b2-b154-d82d662971d5",
+    "slug": "one-up-on-wall-street",
+    "name": "One Up on Wall Street",
+    "author": "Peter Lynch",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 9
+  },
+  {
+    "id": "43cbe508-b291-81b6-a8a2-c34dddda7e14",
+    "slug": "the-one-page-financial-plan",
+    "name": "The One-Page Financial Plan",
+    "author": "Carl Richards",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 10
+  },
+  {
+    "id": "43cbe508-b291-8114-a635-db56e4bf4099",
+    "slug": "the-pencil",
+    "name": "The Pencil",
+    "author": "Henry Petroski",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 11
+  },
+  {
+    "id": "43cbe508-b291-813d-b263-e4e649aeef7f",
+    "slug": "the-box",
+    "name": "The Box",
+    "author": "Marc Levinson",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 12
+  },
+  {
+    "id": "43cbe508-b291-81ba-b3ff-cd0da8383052",
+    "slug": "for-all-the-tea-in-china",
+    "name": "For All the Tea in China",
+    "author": "Sarah Rose",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 13
+  },
+  {
+    "id": "43cbe508-b291-81bc-a088-da21341e77ba",
+    "slug": "the-golden-thread",
+    "name": "The Golden Thread",
+    "author": "Kassia St Clair",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 14
+  },
+  {
+    "id": "43cbe508-b291-81ce-b669-ccaecacc2ed7",
+    "slug": "banana",
+    "name": "Banana",
+    "author": "Dan Koeppel",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 15
+  },
+  {
+    "id": "43cbe508-b291-81e0-81b1-f10964c23193",
+    "slug": "mauve",
+    "name": "Mauve",
+    "author": "Simon Garfield",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 16
+  },
+  {
+    "id": "43cbe508-b291-81e1-a895-cc5274315d16",
+    "slug": "the-arcanum",
+    "name": "The Arcanum",
+    "author": "Janet Gleeson",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 17
+  },
+  {
+    "id": "43cbe508-b291-81ef-ad12-ccd62f24cc4e",
+    "slug": "stuff-matters",
+    "name": "Stuff Matters",
+    "author": "Mark Miodownik",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 18
+  },
+  {
+    "id": "43cbe508-b291-81ff-aafa-eb73cd7d986b",
+    "slug": "uncommon-grounds",
+    "name": "Uncommon Grounds",
+    "author": "Mark Pendergrast",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 19
+  },
+  {
+    "id": "43cbe508-b291-812c-af1d-f2c37ac9c9f3",
+    "slug": "high-school-english-grammar-and-composition",
+    "name": "High School English Grammar and Composition",
+    "author": "Wren and Martin",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 20
+  },
+  {
+    "id": "43cbe508-b291-8152-8fea-d162aff7f257",
+    "slug": "how-to-prepare-for-verbal-ability-and-reading-comprehension-for-",
+    "name": "How to Prepare for Verbal Ability and Reading Comprehension for CAT",
+    "author": "Arun Sharma & Meenakshi Upadhyay",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 21
+  },
+  {
+    "id": "43cbe508-b291-815d-96d9-c858d711a709",
+    "slug": "logical-reasoning-and-data-interpretation-for-the-cat",
+    "name": "Logical Reasoning and Data Interpretation for the CAT",
+    "author": "Nishit K. Sinha",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 22
+  },
+  {
+    "id": "43cbe508-b291-8167-a2f4-d0ba647788ac",
+    "slug": "past-years-cat-questions",
+    "name": "Past Years' CAT Questions",
+    "author": "G.K. Publications",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 23
+  },
+  {
+    "id": "43cbe508-b291-817b-92c4-e55cc116abfe",
+    "slug": "psc-for-va-for-cat",
+    "name": "PSC for VA for CAT",
+    "author": "Nishit K. Sinha",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 24
+  },
+  {
+    "id": "43cbe508-b291-8180-bff6-d1e7ac45e4cc",
+    "slug": "cat-data-interpretation-logical-reasoning",
+    "name": "CAT Data Interpretation & Logical Reasoning",
+    "author": "Gautam Puri",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 25
+  },
+  {
+    "id": "43cbe508-b291-81bb-a763-d8615aa11a63",
+    "slug": "how-to-prepare-for-data-interpretation-for-cat",
+    "name": "How to Prepare for Data Interpretation for CAT",
+    "author": "Arun Sharma",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 26
+  },
+  {
+    "id": "43cbe508-b291-81e2-aaa5-d1acf94c05b5",
+    "slug": "30-days-to-a-more-powerful-vocabulary",
+    "name": "30 Days to a More Powerful Vocabulary",
+    "author": "Wilfred Funk & Norman Lewis",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 27
+  },
+  {
+    "id": "43cbe508-b291-81e6-ae85-f61eae5c8563",
+    "slug": "quantum-cat",
+    "name": "Quantum CAT",
+    "author": "Arihant",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 28
+  },
+  {
+    "id": "43cbe508-b291-81f8-b466-ec21ecfd13e7",
+    "slug": "data-interpretation-data-sufficiency",
+    "name": "Data Interpretation & Data Sufficiency",
+    "author": "Ananta Ashisha",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 29
+  },
+  {
+    "id": "43cbe508-b291-81fb-af46-e0f0eb7fbd9a",
+    "slug": "word-power-made-easy",
+    "name": "Word Power Made Easy",
+    "author": "Norman Lewis",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 30
+  },
+  {
+    "id": "43cbe508-b291-810f-80fc-f4a599432be9",
+    "slug": "india-in-slow-motion",
+    "name": "India in Slow Motion",
+    "author": "Mark Tully",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 31
+  },
+  {
+    "id": "43cbe508-b291-8110-ad7f-c7cf490f7876",
+    "slug": "outliers",
+    "name": "Outliers",
+    "author": "Malcolm Gladwell",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 32
+  },
+  {
+    "id": "43cbe508-b291-812e-853b-f0669fc6dc32",
+    "slug": "long-walk-to-freedom",
+    "name": "Long Walk to Freedom",
+    "author": "Nelson Mandela",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 33
+  },
+  {
+    "id": "43cbe508-b291-812f-90db-f2630c629863",
+    "slug": "a-brief-history-of-time",
+    "name": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 34
+  },
+  {
+    "id": "43cbe508-b291-8139-8a20-d3cb1ca40a23",
+    "slug": "capitalism-and-freedom",
+    "name": "Capitalism and Freedom",
+    "author": "Milton Friedman",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 35
+  },
+  {
+    "id": "43cbe508-b291-8147-b692-e211fca1d20b",
+    "slug": "purple-cow",
+    "name": "Purple Cow",
+    "author": "Seth Godin",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 36
+  },
+  {
+    "id": "43cbe508-b291-8166-b2c1-edb5445608bf",
+    "slug": "cosmos",
+    "name": "Cosmos",
+    "author": "Carl Sagan",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 37
+  },
+  {
+    "id": "43cbe508-b291-8180-ab94-fb66c5a3cbbf",
+    "slug": "day-to-day-economics",
+    "name": "Day to Day Economics",
+    "author": "Satish Y. Deodhar",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 38
+  },
+  {
+    "id": "43cbe508-b291-819d-b477-c1f7e07cf150",
+    "slug": "jaya-an-illustrated-retelling-of-the-mahabharata",
+    "name": "Jaya: An Illustrated Retelling of the Mahabharata",
+    "author": "Devdutt Pattanaik",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 39
+  },
+  {
+    "id": "43cbe508-b291-81b4-a358-e2b5a391c9a2",
+    "slug": "india-unbound",
+    "name": "India Unbound",
+    "author": "Gurcharan Das",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 40
+  },
+  {
+    "id": "43cbe508-b291-81dd-9e2f-cdef229863ab",
+    "slug": "jack-straight-from-the-gut",
+    "name": "Jack: Straight from the Gut",
+    "author": "Jack Welch",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 41
+  },
+  {
+    "id": "43cbe508-b291-81f0-bcfb-cc17b4fa147f",
+    "slug": "the-hard-thing-about-hard-things",
+    "name": "The Hard Thing About Hard Things",
+    "author": "Ben Horowitz",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 42
+  },
+  {
+    "id": "43cbe508-b291-81f6-a6cb-fcdde2dcbca1",
+    "slug": "wings-of-fire",
+    "name": "Wings of Fire",
+    "author": "A.P.J. Abdul Kalam",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 43
+  },
+  {
+    "id": "43cbe508-b291-8104-8037-e0431acb84a4",
+    "slug": "the-wealth-ladder",
+    "name": "The Wealth Ladder",
+    "author": "Nick Maggiulli",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 44
+  },
+  {
+    "id": "43cbe508-b291-8104-9805-f836e3220dd0",
+    "slug": "leadership-in-turbulent-times",
+    "name": "Leadership in Turbulent Times",
+    "author": "Doris Kearns Goodwin",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 45
+  },
+  {
+    "id": "43cbe508-b291-8106-a6d2-ff3ab6ca840a",
+    "slug": "blink",
+    "name": "Blink",
+    "author": "Malcolm Gladwell",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 46
+  },
+  {
+    "id": "43cbe508-b291-8118-978b-de11d4ad80e4",
+    "slug": "the-drunkards-walk",
+    "name": "The Drunkard's Walk",
+    "author": "Leonard Mlodinow",
+    "domain": [],
+    "status": "planned",
+    "month": null,
+    "year": 2027,
+    "order": 47
+  },
+  {
+    "id": "43cbe508-b291-8122-b879-ddc0998572c0",
+    "slug": "data-empire",
+    "name": "Data Empire",
+    "author": "Roopika Risam",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 48
+  },
+  {
+    "id": "43cbe508-b291-812a-a6fc-d007c6f2d1b7",
+    "slug": "factfulness",
+    "name": "Factfulness",
+    "author": "Hans Rosling, Ola Rosling & Anna Rosling Rönnlund",
+    "domain": [],
+    "status": "planned",
+    "month": null,
+    "year": 2027,
+    "order": 49
+  },
+  {
+    "id": "43cbe508-b291-813a-8115-ccb8d70bdcaa",
+    "slug": "born-of-this-land",
+    "name": "Born of This Land",
+    "author": "Chung Ju-yung",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 50
+  },
+  {
+    "id": "43cbe508-b291-813a-ae1b-c693aa4eb016",
+    "slug": "the-outsiders",
+    "name": "The Outsiders",
+    "author": "William N. Thorndike",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 51
+  },
+  {
+    "id": "43cbe508-b291-8156-a9c6-ed2555d73678",
+    "slug": "influence",
+    "name": "Influence",
+    "author": "Robert B. Cialdini",
+    "domain": [],
+    "status": "planned",
+    "month": null,
+    "year": 2027,
+    "order": 52
+  },
+  {
+    "id": "43cbe508-b291-816b-a8db-f8e2942d72ba",
+    "slug": "what-could-possibly-go-right",
+    "name": "What Could Possibly Go Right?",
+    "author": "Danny Meyer",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 53
+  },
+  {
+    "id": "43cbe508-b291-8171-a67e-f1e233264a04",
+    "slug": "sleights-of-mind",
+    "name": "Sleights of Mind",
+    "author": "Stephen L. Macknik & Susana Martinez-Conde",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 54
+  },
+  {
+    "id": "43cbe508-b291-817b-8ec4-cedb4409a01e",
+    "slug": "getting-to-yes",
+    "name": "Getting to Yes",
+    "author": "Roger Fisher, William Ury & Bruce Patton",
+    "domain": [],
+    "status": "planned",
+    "month": null,
+    "year": 2027,
+    "order": 55
+  },
+  {
+    "id": "43cbe508-b291-817b-8f49-c9ced423d970",
+    "slug": "the-mind-of-a-mnemonist",
+    "name": "The Mind of a Mnemonist",
+    "author": "A.R. Luria",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 56
+  },
+  {
+    "id": "43cbe508-b291-818b-ab9a-c3e635ae312c",
+    "slug": "how-the-world-really-works",
+    "name": "How the World Really Works",
+    "author": "Vaclav Smil",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 57
+  },
+  {
+    "id": "43cbe508-b291-818e-8bef-e9997b7505ce",
+    "slug": "a-different-kind-of-power",
+    "name": "A Different Kind of Power",
+    "author": "Jacinda Ardern",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 58
+  },
+  {
+    "id": "43cbe508-b291-818e-9dcd-e1361a0fb6be",
+    "slug": "vibe",
+    "name": "Vibe",
+    "author": "Adam Grant",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 59
+  },
+  {
+    "id": "43cbe508-b291-8194-bddd-d3dde17fc381",
+    "slug": "from-third-world-to-first",
+    "name": "From Third World to First",
+    "author": "Lee Kuan Yew",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 60
+  },
+  {
+    "id": "43cbe508-b291-81a0-94bf-fd6fec7b74e9",
+    "slug": "prophecy",
+    "name": "Prophecy",
+    "author": "Carissa Véliz",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 61
+  },
+  {
+    "id": "43cbe508-b291-81a4-a278-cc9c7b2fae37",
+    "slug": "surely-youre-joking-mr-feynman",
+    "name": "Surely You're Joking, Mr. Feynman!",
+    "author": "Richard P. Feynman",
+    "domain": [],
+    "status": "planned",
+    "month": null,
+    "year": 2027,
+    "order": 62
+  },
+  {
+    "id": "43cbe508-b291-81ac-b7c2-c2cfb6a32659",
+    "slug": "steve-jobs-in-exile",
+    "name": "Steve Jobs in Exile",
+    "author": "Geoffrey Cain",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 63
+  },
+  {
+    "id": "43cbe508-b291-81ad-b997-cbe598b2c37b",
+    "slug": "business-adventures",
+    "name": "Business Adventures",
+    "author": "John Brooks",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 64
+  },
+  {
+    "id": "43cbe508-b291-81af-9a33-fc957b97c717",
+    "slug": "cues",
+    "name": "Cues",
+    "author": "Vanessa Van Edwards",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 65
+  },
+  {
+    "id": "43cbe508-b291-81af-a6aa-c4a1ed678169",
+    "slug": "the-intelligent-investor",
+    "name": "The Intelligent Investor",
+    "author": "Benjamin Graham",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 66
+  },
+  {
+    "id": "43cbe508-b291-81c3-b04f-dfb0f7874663",
+    "slug": "your-brain-is-a-time-machine",
+    "name": "Your Brain Is a Time Machine",
+    "author": "Dean Buonomano",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 67
+  },
+  {
+    "id": "43cbe508-b291-81ca-9e9a-ecee3fcc3377",
+    "slug": "only-the-paranoid-survive",
+    "name": "Only the Paranoid Survive",
+    "author": "Andy Grove",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 68
+  },
+  {
+    "id": "43cbe508-b291-81cd-a366-f659e3b18911",
+    "slug": "incorruptible",
+    "name": "Incorruptible",
+    "author": "Eric Ries",
+    "domain": [],
+    "status": "planned",
+    "month": null,
+    "year": 2027,
+    "order": 69
+  },
+  {
+    "id": "43cbe508-b291-81ce-abed-e943f10c28cf",
+    "slug": "shoe-dog",
+    "name": "Shoe Dog",
+    "author": "Phil Knight",
+    "domain": [],
+    "status": "planned",
+    "month": null,
+    "year": 2027,
+    "order": 70
+  },
+  {
+    "id": "43cbe508-b291-81d6-a819-e337de9918c7",
+    "slug": "endurance-shackletons-incredible-voyage",
+    "name": "Endurance: Shackleton's Incredible Voyage",
+    "author": "Alfred Lansing",
+    "domain": [],
+    "status": "planned",
+    "month": null,
+    "year": 2027,
+    "order": 71
+  },
+  {
+    "id": "43cbe508-b291-81db-af02-ef8e7245930a",
+    "slug": "the-last-best-place-on-the-internet",
+    "name": "The Last Best Place on the Internet",
+    "author": "Richard Cooke",
+    "domain": [],
+    "status": "backlog",
+    "month": null,
+    "year": null,
+    "order": 72
+  },
+  {
+    "id": "43cbe508-b291-81e6-a6f2-df3deb6d315f",
+    "slug": "the-anthropocene-reviewed",
+    "name": "The Anthropocene Reviewed",
+    "author": "John Green",
+    "domain": [],
+    "status": "planned",
+    "month": null,
+    "year": 2027,
+    "order": 73
+  },
+  {
+    "id": "43cbe508-b291-81ee-be08-ee8b5429d97c",
+    "slug": "the-infinity-machine",
+    "name": "The Infinity Machine",
+    "author": "Sebastian Mallaby",
+    "domain": [],
+    "status": "planned",
+    "month": null,
+    "year": 2027,
+    "order": 74
+  },
+  {
     "id": "43bbe508-b291-8102-bb2a-da3f2957429c",
     "slug": "when-breath-becomes-air",
     "name": "When Breath Becomes Air",
     "author": "Paul Kalanithi",
-    "domain": [
-      "Philosophy",
-      "Biography"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 0
+    "order": 75
   },
   {
     "id": "43bbe508-b291-8109-96d4-e79947431b7e",
     "slug": "meditations",
     "name": "Meditations",
     "author": "Marcus Aurelius",
-    "domain": [
-      "Philosophy",
-      "Leadership & Philosophy"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 1
+    "order": 76
   },
   {
     "id": "43bbe508-b291-8109-9a9e-d4d463e1075b",
     "slug": "letters-to-a-young-poet",
     "name": "Letters to a Young Poet",
     "author": "Rainer Maria Rilke",
-    "domain": [
-      "Philosophy",
-      "Personal Development"
-    ],
-    "status": "up next",
+    "domain": [],
+    "status": "planned",
     "month": "Dec",
     "year": 2026,
-    "order": 2
+    "order": 77
   },
   {
     "id": "43bbe508-b291-8129-80c4-c5978967e054",
     "slug": "the-art-of-gathering",
     "name": "The Art of Gathering",
     "author": "Priya Parker",
-    "domain": [
-      "Psychology & Communication"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 3
+    "order": 78
   },
   {
     "id": "43bbe508-b291-812d-938b-ef8f50029bae",
     "slug": "the-psychology-of-money",
     "name": "The Psychology of Money",
     "author": "Morgan Housel",
-    "domain": [
-      "Finance",
-      "Psychology & Communication"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 4
+    "order": 79
   },
   {
     "id": "43bbe508-b291-8144-a87f-e7d528e5a8d2",
     "slug": "chess-story",
     "name": "Chess Story",
     "author": "Stefan Zweig",
-    "domain": [
-      "Psychology & Communication",
-      "Philosophy"
-    ],
-    "status": "up next",
+    "domain": [],
+    "status": "planned",
     "month": "Dec",
     "year": 2026,
-    "order": 5
+    "order": 80
   },
   {
     "id": "43bbe508-b291-814d-9a6a-d9660aabc5db",
     "slug": "the-boom-effect",
     "name": "The Boom Effect",
     "author": "Aayush Puthran & Nicholas Brookes",
-    "domain": [
-      "Biography"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 6
+    "order": 81
   },
   {
     "id": "43bbe508-b291-814e-b4d2-c9b3337c099a",
     "slug": "elon-musk",
     "name": "Elon Musk",
     "author": "Walter Isaacson",
-    "domain": [
-      "Biography",
-      "Product & Business"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 7
+    "order": 82
   },
   {
     "id": "43bbe508-b291-8161-875b-e369db12ce0f",
     "slug": "deep-work",
     "name": "Deep Work",
     "author": "Cal Newport",
-    "domain": [
-      "Personal Development",
-      "Frameworks and Logic"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 8
+    "order": 83
   },
   {
     "id": "43bbe508-b291-8167-be3a-c728b9c0bd84",
     "slug": "youre-not-listening",
     "name": "You're Not Listening",
     "author": "Kate Murphy",
-    "domain": [
-      "Psychology & Communication"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 9
+    "order": 84
   },
   {
     "id": "43bbe508-b291-8184-92f3-dd3e70f23cdd",
     "slug": "will-ai-murder-us-all",
     "name": "Will AI Murder Us All?",
     "author": "Aakash Singh Rathore",
-    "domain": [
-      "Society",
-      "Philosophy"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "backlog",
     "month": null,
-    "year": 2027,
-    "order": 10
+    "year": null,
+    "order": 85
   },
   {
     "id": "43bbe508-b291-818e-be18-f7309e81c4d0",
     "slug": "the-art-of-organizing-thoughts",
     "name": "The Art of Organizing Thoughts",
     "author": "Shigehiko Toyama",
-    "domain": [
-      "Frameworks and Logic",
-      "Philosophy"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 11
+    "order": 86
   },
   {
     "id": "43bbe508-b291-819f-b73a-f93b5d6e088b",
     "slug": "the-constitution-and-the-people",
     "name": "The Constitution and the People",
     "author": "Anurag Bhaskar",
-    "domain": [
-      "History & Society"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 12
+    "order": 87
   },
   {
     "id": "43bbe508-b291-81a0-b295-feac12a297e9",
     "slug": "salt-a-world-history",
     "name": "Salt: A World History",
     "author": "Mark Kurlansky",
-    "domain": [
-      "History",
-      "Society"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 13
+    "order": 88
   },
   {
     "id": "43bbe508-b291-81a4-b932-c5c2f8f35b35",
     "slug": "the-expectation-effect",
     "name": "The Expectation Effect",
     "author": "David Robson",
-    "domain": [
-      "Psychology & Communication",
-      "Personal Development"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "backlog",
     "month": null,
-    "year": 2027,
-    "order": 14
+    "year": null,
+    "order": 89
   },
   {
     "id": "43bbe508-b291-81ae-900e-fc771c2948cb",
     "slug": "how-to-win-friends-and-influence-people",
     "name": "How to Win Friends and Influence People",
     "author": "Dale Carnegie",
-    "domain": [
-      "Psychology & Communication"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 15
+    "order": 90
   },
   {
     "id": "43bbe508-b291-81af-9829-f2e19fdfe079",
     "slug": "the-order-of-time",
     "name": "The Order of Time",
     "author": "Carlo Rovelli",
-    "domain": [
-      "Philosophy",
-      "Frameworks and Logic"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 16
+    "order": 91
   },
   {
     "id": "43bbe508-b291-81b5-a836-f58b2d6fa95a",
     "slug": "our-moon-has-blood-clots",
     "name": "Our Moon Has Blood Clots",
     "author": "Rahul Pandita",
-    "domain": [
-      "History",
-      "Biography"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 17
+    "order": 92
   },
   {
     "id": "43bbe508-b291-81bc-b0ac-df6d624b378d",
     "slug": "supercommunicators",
     "name": "Supercommunicators",
     "author": "Charles Duhigg",
-    "domain": [
-      "Psychology & Communication"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 18
+    "order": 93
   },
   {
     "id": "43bbe508-b291-81ce-b499-ca4720fb481e",
     "slug": "the-7-habits-of-highly-effective-people",
     "name": "The 7 Habits of Highly Effective People",
     "author": "Stephen R. Covey",
-    "domain": [
-      "Personal Development"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 19
+    "order": 94
   },
   {
     "id": "43bbe508-b291-81d9-9419-c08f4e7d669f",
     "slug": "what-i-talk-about-when-i-talk-about-running",
     "name": "What I Talk About When I Talk About Running",
     "author": "Haruki Murakami",
-    "domain": [
-      "Biography",
-      "Personal Development"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 20
+    "order": 95
   },
   {
     "id": "43bbe508-b291-81e3-9df3-edef19b30fbb",
     "slug": "the-good-life",
     "name": "The Good Life",
     "author": "Robert Waldinger & Marc Schulz",
-    "domain": [
-      "Psychology & Communication",
-      "Personal Development"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 21
+    "order": 96
   },
   {
     "id": "43bbe508-b291-81f9-9e7e-f3c376a0448e",
     "slug": "how-to-know-a-person",
     "name": "How to Know a Person",
     "author": "David Brooks",
-    "domain": [
-      "Psychology & Communication"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 22
+    "order": 97
   },
   {
     "id": "43bbe508-b291-81fd-b003-e9bc89bc793f",
     "slug": "the-nitrogen-bomb",
     "name": "The Nitrogen Bomb",
     "author": "Jacob Koshy",
-    "domain": [
-      "Society",
-      "History"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 23
+    "order": 98
   },
   {
     "id": "43abe508-b291-80e8-b6b2-d923f1a2d5cc",
     "slug": "psycho-cybernetics",
     "name": "Psycho Cybernetics",
     "author": "Maxwell Maltz",
-    "domain": [
-      "Psychology & Communication"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 24
+    "order": 99
   },
   {
     "id": "431be508-b291-80ad-ae3b-f0386402296a",
     "slug": "steal-like-an-artist",
     "name": "Steal like an artist",
     "author": "Austin Kleon",
-    "domain": [
-      "Frameworks and Logic"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Dec",
     "year": 2026,
-    "order": 25
+    "order": 100
   },
   {
     "id": "421be508-b291-8039-b764-ee2870afd291",
     "slug": "tuesdays-with-morrie",
     "name": "Tuesdays with Morrie",
     "author": "Mitch Albom",
-    "domain": [
-      "Philosophy",
-      "Society"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Nov",
     "year": 2026,
-    "order": 26
+    "order": 101
   },
   {
     "id": "35bbe508-b291-8059-9219-f396d869a384",
     "slug": "thinking-fast-and-slow",
     "name": "Thinking fast and slow",
     "author": "Daniel Kahneman",
-    "domain": [
-      "Psychology & Communication",
-      "Frameworks and Logic"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 27
+    "order": 102
   },
   {
     "id": "35bbe508-b291-80cd-8190-d4ad86cc094c",
     "slug": "hooked",
     "name": "Hooked",
     "author": "Nir Eyal",
-    "domain": [
-      "Product & Business",
-      "Psychology & Communication"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "backlog",
     "month": null,
-    "year": 2027,
-    "order": 28
+    "year": null,
+    "order": 103
   },
   {
     "id": "35bbe508-b291-80a7-9922-f7ab63a30eb0",
     "slug": "unreasonable-hospitality",
     "name": "Unreasonable Hospitality",
     "author": "Will Guidara",
-    "domain": [
-      "Product & Business",
-      "Leadership & Philosophy"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 29
+    "order": 104
   },
   {
     "id": "326be508-b291-806f-bb55-d9c2ed5cf9bf",
@@ -415,444 +1160,350 @@
     "name": "Bhagavad Gita",
     "author": null,
     "domain": [],
-    "status": "tbd",
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 30
+    "order": 105
   },
   {
     "id": "30abe508-b291-808c-b131-fd69c620bed0",
     "slug": "principles",
     "name": "Principles",
     "author": "Ray Dalio",
-    "domain": [
-      "Product & Business",
-      "Frameworks and Logic",
-      "Biography"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 31
+    "order": 106
   },
   {
     "id": "2f6be508-b291-8036-9352-d7fe051a56c1",
     "slug": "the-art-of-strategy",
     "name": "The Art of Strategy",
     "author": "Avinash Dixit & Barry Nalebuff",
-    "domain": [
-      "Psychology & Communication",
-      "Product & Business",
-      "Frameworks and Logic"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 32
+    "order": 107
   },
   {
     "id": "2eebe508-b291-80b2-877a-d7fcabe2ac72",
     "slug": "steve-jobs",
     "name": "Steve Jobs",
     "author": "Walter Isaacson",
-    "domain": [
-      "Leadership & Philosophy",
-      "Product & Business",
-      "Biography"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 33
+    "order": 108
   },
   {
     "id": "2eebe508-b291-803e-b047-fd24b139c89a",
     "slug": "how-economy-works",
     "name": "How economy works",
     "author": "George Adamides",
-    "domain": [
-      "Product & Business",
-      "Society",
-      "Finance"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 34
+    "order": 109
   },
   {
     "id": "2eebe508-b291-8049-b008-c150aa0b7cf9",
     "slug": "the-minimalist-entrepreneur",
     "name": "The minimalist Entrepreneur",
     "author": "Sahil Lavingia",
-    "domain": [
-      "Product & Business",
-      "Leadership & Philosophy"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 35
+    "order": 110
   },
   {
     "id": "2eebe508-b291-801f-a565-e92e3f837edb",
     "slug": "the-mom-test",
     "name": "The Mom Test",
     "author": "Rob Fitzpatrick",
-    "domain": [
-      "Leadership & Philosophy",
-      "Product & Business",
-      "Psychology & Communication",
-      "Frameworks and Logic"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 36
+    "order": 111
   },
   {
     "id": "2eebe508-b291-80ea-b54f-e0d05a5b7cd3",
     "slug": "the-saas-playbook",
     "name": "The SaaS Playbook",
     "author": "Rob Walling",
-    "domain": [
-      "Leadership & Philosophy",
-      "Product & Business"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 37
+    "order": 112
   },
   {
     "id": "2eebe508-b291-8086-be46-c21bb68843c4",
     "slug": "obviously-awesome",
     "name": "Obviously Awesome",
     "author": "April Dunford",
-    "domain": [
-      "Product & Business",
-      "Psychology & Communication"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Feb",
     "year": 2026,
-    "order": 38
+    "order": 113
   },
   {
     "id": "2eabe508-b291-8090-aca7-ce4b783bbff5",
     "slug": "the-design-of-everyday-things",
     "name": "The design of Everyday Things",
     "author": "Don Norman",
-    "domain": [
-      "Product & Business",
-      "Frameworks and Logic",
-      "Psychology & Communication"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": null,
     "year": 2027,
-    "order": 39
+    "order": 114
   },
   {
     "id": "2eabe508-b291-80a8-932f-dc5884f25e96",
     "slug": "the-black-swan",
     "name": "The Black Swan",
     "author": "Nassim N. Taleb",
-    "domain": [
-      "Frameworks and Logic",
-      "Product & Business",
-      "History",
-      "Society"
-    ],
+    "domain": [],
     "status": "reading",
     "month": "Dec",
     "year": 2026,
-    "order": 40
+    "order": 115
   },
   {
     "id": "2eabe508-b291-8042-bece-ef4aa1f3f2a1",
     "slug": "the-anxious-generation",
     "name": "The Anxious Generation",
     "author": "Jonathan Haidt",
-    "domain": [
-      "Psychology & Communication",
-      "Society"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 41
+    "order": 116
   },
   {
     "id": "2eabe508-b291-8042-9bd7-d6fd43034615",
     "slug": "mans-search-for-meaning",
     "name": "Mans Search for meaning",
     "author": "Viktor Frankl",
-    "domain": [
-      "Leadership & Philosophy",
-      "Personal Development"
-    ],
-    "status": "enqueued",
+    "domain": [],
+    "status": "planned",
     "month": "Jan",
     "year": 2027,
-    "order": 42
+    "order": 117
   },
   {
     "id": "2e4be508-b291-812c-bb4b-d81edc670cff",
     "slug": "men-are-from-mars-women-are-from-venus",
     "name": "Men are from Mars, Women are from Venus",
     "author": "John Gray",
-    "domain": [
-      "Psychology & Communication"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Nov",
     "year": 2025,
-    "order": 43
+    "order": 118
   },
   {
     "id": "2e4be508-b291-813e-9efc-d64fe0afc9b0",
     "slug": "thank-you-for-arguing",
     "name": "Thank you for Arguing",
     "author": "Jay Heinrichs",
-    "domain": [
-      "Psychology & Communication"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Dec",
     "year": 2025,
-    "order": 44
+    "order": 119
   },
   {
     "id": "2e4be508-b291-81a3-bf4f-e2aa0cdde303",
     "slug": "zero-to-one",
     "name": "Zero to One",
     "author": "Peter Thiel",
-    "domain": [
-      "Product & Business"
-    ],
+    "domain": [],
     "status": "done",
     "month": null,
     "year": 2025,
-    "order": 45
+    "order": 120
   },
   {
     "id": "2e4be508-b291-81a4-8dfa-feed921126b5",
     "slug": "the-almanack-of-naval-ravikant",
     "name": "The Almanack of Naval Ravikant",
     "author": "Eric Jorgenson",
-    "domain": [
-      "Product & Business",
-      "Leadership & Philosophy",
-      "Personal Development"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 46
+    "order": 121
   },
   {
     "id": "2e4be508-b291-81e7-ad06-c9d872cd6726",
     "slug": "things-become-other-things",
     "name": "Things become other things",
     "author": "Craig Mod",
-    "domain": [
-      "Philosophy",
-      "Society"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 47
+    "order": 122
   },
   {
     "id": "2e4be508-b291-8100-bc96-eca62f32e8b3",
     "slug": "ikigai",
     "name": "Ikigai",
     "author": "Héctor García & Francesc Miralles",
-    "domain": [
-      "Personal Development"
-    ],
+    "domain": [],
     "status": "done",
     "month": null,
     "year": 2025,
-    "order": 48
+    "order": 123
   },
   {
     "id": "2e4be508-b291-813a-b18b-fe8709185c22",
     "slug": "a-mathematicians-lament",
     "name": "A Mathematicians Lament",
     "author": "Paul Lockhart",
-    "domain": [
-      "Frameworks and Logic",
-      "History"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Feb",
     "year": 2026,
-    "order": 49
+    "order": 124
   },
   {
     "id": "2e4be508-b291-814c-90e3-fd185d409403",
     "slug": "the-daily-stoic",
     "name": "The Daily Stoic",
     "author": "Ryan Holiday and Stephen Hanselman",
-    "domain": [
-      "Personal Development"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Jan",
     "year": 2026,
-    "order": 50
+    "order": 125
   },
   {
     "id": "2e4be508-b291-8152-9ba8-eac6cb5c4ed2",
     "slug": "atomic-habits",
     "name": "Atomic Habits",
     "author": "James Clear",
-    "domain": [
-      "Personal Development"
-    ],
+    "domain": [],
     "status": "done",
     "month": null,
     "year": 2025,
-    "order": 51
+    "order": 126
   },
   {
     "id": "2e4be508-b291-81a4-a39e-f95be398bcf1",
     "slug": "the-change-book",
     "name": "The Change Book",
     "author": "Mikael Krogerus and Roman Tschäppeler",
-    "domain": [
-      "Society",
-      "History"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Sept",
     "year": 2025,
-    "order": 52
+    "order": 127
   },
   {
     "id": "2e4be508-b291-81ab-9403-cdf2d03fbc65",
     "slug": "you2",
     "name": "You²",
     "author": "Price Pritchett",
-    "domain": [
-      "Personal Development"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Oct",
     "year": 2025,
-    "order": 53
+    "order": 128
   },
   {
     "id": "2e4be508-b291-81b1-8b15-fea6f6293d4c",
     "slug": "the-5am-club",
     "name": "The 5am Club",
     "author": "Robin Sharma",
-    "domain": [
-      "Personal Development"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Nov",
     "year": 2025,
-    "order": 54
+    "order": 129
   },
   {
     "id": "2e4be508-b291-81d0-bd4f-e02829ac4833",
     "slug": "skill-with-people",
     "name": "Skill with People",
     "author": "Les Giblin",
-    "domain": [
-      "Psychology & Communication"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Jan",
     "year": 2026,
-    "order": 55
+    "order": 130
   },
   {
     "id": "2e4be508-b291-8122-a6d8-de7a1e046fd6",
     "slug": "jonathan-livingston-seagull",
     "name": "Jonathan Livingston Seagull",
     "author": "Richard Bach",
-    "domain": [
-      "Personal Development"
-    ],
+    "domain": [],
     "status": "done",
     "month": null,
     "year": 2025,
-    "order": 56
+    "order": 131
   },
   {
     "id": "2e4be508-b291-8157-982e-febbff4981d2",
     "slug": "as-a-man-thinketh",
     "name": "As a Man Thinketh",
     "author": "James Allen",
-    "domain": [
-      "Psychology & Communication",
-      "Philosophy",
-      "Personal Development"
-    ],
-    "status": "tbd",
+    "domain": [],
+    "status": "backlog",
     "month": null,
     "year": null,
-    "order": 57
+    "order": 132
   },
   {
     "id": "2e4be508-b291-815d-9c29-d999877024a9",
     "slug": "sapiens",
     "name": "Sapiens",
     "author": "Yuval Noah Harari",
-    "domain": [
-      "History",
-      "Philosophy"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Jan",
     "year": 2026,
-    "order": 58
+    "order": 133
   },
   {
     "id": "2e4be508-b291-81ab-8bac-ff687c560f51",
     "slug": "the-metamorphosis",
     "name": "The Metamorphosis",
     "author": "Franz Kafka",
-    "domain": [
-      "History",
-      "Philosophy"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Jan",
     "year": 2026,
-    "order": 59
+    "order": 134
   },
   {
     "id": "2e4be508-b291-81c5-8089-ebc7e1bafa8f",
     "slug": "when-everyone-knows-that-everyone-knows",
     "name": "When everyone knows that everyone knows",
     "author": "Steven Pinker",
-    "domain": [
-      "History",
-      "Frameworks and Logic",
-      "Society"
-    ],
+    "domain": [],
     "status": "done",
     "month": "Feb",
     "year": 2026,
-    "order": 60
+    "order": 135
   },
   {
     "id": "2e4be508-b291-8119-af83-f3fe8d44ef1f",
     "slug": "the-4-hour-work-week",
     "name": "The 4-hour Work Week",
     "author": "Timothy Ferriss",
-    "domain": [
-      "Product & Business"
-    ],
+    "domain": [],
     "status": "done",
     "month": null,
     "year": 2025,
-    "order": 61
+    "order": 136
   }
 ]
