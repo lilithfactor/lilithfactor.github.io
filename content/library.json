@@ -929,9 +929,9 @@
     "name": "Letters to a Young Poet",
     "author": "Rainer Maria Rilke",
     "domain": [],
-    "status": "planned",
-    "month": "Dec",
-    "year": 2026,
+    "status": "dropped",
+    "month": null,
+    "year": null,
     "order": 84
   },
   {
@@ -962,7 +962,7 @@
     "name": "Chess Story",
     "author": "Stefan Zweig",
     "domain": [],
-    "status": "planned",
+    "status": "done",
     "month": "Dec",
     "year": 2026,
     "order": 87
